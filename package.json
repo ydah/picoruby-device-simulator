@@ -15,7 +15,7 @@
     "preview:gzip": "node scripts/static-server.mjs dist"
   },
   "dependencies": {
-    "@codemirror/legacy-modes": "^6.5.3",
+    "@codemirror/legacy-modes": "^6.5.5",
     "@picoruby/wasm-wasi": "^4.0.3",
     "codemirror": "^6.0.2",
     "js-yaml": "^5.4.1"
